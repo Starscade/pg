@@ -59,7 +59,7 @@ while [ "$#" -gt 0 ]; do
 			;;
 		--update)
 			curl -fLsSo "$(command -v "$0")" \
-				"https://${CMD_NAME}.angus.sh/install.sh" \
+				"https://raw.githubusercontent.com/Starscade/pg/refs/heads/main/install.sh" \
 				&& print_ok "\033[1m$($(command -v "$0") --version)\033[0m" \
 				|| panic 'Upgrade failed!'
 			exit
