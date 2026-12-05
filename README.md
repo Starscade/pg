@@ -7,7 +7,7 @@ A convenience script for interfacing with PostgreSQL.
 ###### INSTALL
 
 ```sh
-curl -fLsSo ~/.local/bin/pg pg.angus.sh/install.sh
+curl -fLsSo ~/.local/bin/pg https://raw.githubusercontent.com/Starscade/pg/refs/heads/main/install.sh
 chmod +x ~/.local/bin/pg
 ```
 
@@ -31,14 +31,14 @@ instance of PostgreSQL:
 pg -q 'SELECT * FROM foo'
 ```
 
-But hold on, `psql` can do this, too! Granted. Let's cut to the chase...
+But hold on, `psql` can do this, too! Let's cut to the chase...
 ```sh
 pg -Q foo
 ```
 
-One thing you'll notice in all of this is that `pg` hasn't been printing
-regular tables on output. They're CSV. By default, `pg` uses the `--csv` and
-`-t` flags to produce a clean data stream that can be piped directly to a file.
+You'll notice that in all of this `pg` doesn't print box tables on output.
+By default, `pg` uses the `--csv` and `-t` flags to produce a clean data stream
+that can be piped directly to a CSV file.
 
 PostgreSQL also has an HTML option: `--html`. We can utilize this in `pg` via:
 ```sh
