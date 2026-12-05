@@ -1,6 +1,7 @@
 #!/bin/sh
 
 CMD_NAME=pg
+GITHUB_URL=https://raw.githubusercontent.com/Starscade/pg/refs/heads/main
 
 test "${0##*/}" = 'install.sh' && {
 	INSTALL_DIR="${HOME}/.local/bin"
@@ -59,13 +60,13 @@ while [ "$#" -gt 0 ]; do
 			;;
 		--update)
 			curl -fLsSo "$(command -v "$0")" \
-				"https://raw.githubusercontent.com/Starscade/pg/refs/heads/main/install.sh" \
+				"${GITHUB_URL}/install.sh" \
 				&& print_ok "\033[1m$($(command -v "$0") --version)\033[0m" \
 				|| panic 'Upgrade failed!'
 			exit
 			;;
 		--help)
-			curl -LsS "https://${CMD_NAME}.angus.sh/README.md" 2>/dev/null
+			curl -LsS "${GITHUB_URL}/README.md" 2>/dev/null
 			exit
 			;;
 		--env)
