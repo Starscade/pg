@@ -36,7 +36,7 @@ But hold on, `psql` can do this, too! Let's cut to the chase...
 pg -Q foo
 ```
 
-You'll notice that in all of this `pg` doesn't print box tables on output.
+You'll notice that `pg` doesn't print box tables on output.
 By default, `pg` uses the `--csv` and `-t` flags to produce a clean data stream
 that can be piped directly to a CSV file.
 
