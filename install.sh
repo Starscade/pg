@@ -49,7 +49,7 @@ PRINT_FORMAT=csv
 while [ "$#" -gt 0 ]; do
 	case "$1" in
 		--version)
-			VERSION='v0.2.0-34-g8833d85'
+			VERSION='v0.3.0'
 			echo "$VERSION"
 			exit
 			;;
